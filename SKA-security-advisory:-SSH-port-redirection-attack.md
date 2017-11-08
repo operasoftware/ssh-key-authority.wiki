@@ -14,7 +14,7 @@ By exploiting this flaw, the user could gain SSH access on another server that i
 * Set up to be managed through SKA, but not currently registered with it
 
 ## Fix
-Commit c184b031 introduces several new configuration options to address this issue, some of which are enabled by default as an immediate measure, and others which are recommended as better long-term solutions.
+Commit [c184b031](https://github.com/operasoftware/ssh-key-authority/commit/c184b031bd2ab86520ce5af14ccb05e1d6a140a7) introduces several new configuration options to address this issue, some of which are enabled by default as an immediate measure, and others which are recommended as better long-term solutions.
 
 ### Host key reset restriction
 The first new option, which is enabled by default, prevents server administrators from resetting the SSH host key of their own server. Only full SKA admins will be able to reset any host keys. This can be an inconvenience if you have a large number of VMs that are often reinstalled by their owners. In such cases, if you have deployed the other protective measures below, you may wish to consider disabling this option.
