@@ -8,4 +8,8 @@ Privilege escalation and risk of access disruption.
 
 ## Fix
 
-This issue was identified and resolved by [MegaManSec](https://github.com/MegaManSec) in [#78](https://github.com/operasoftware/ssh-key-authority/pull/78).
+This issue was fixed in commit aa71765.
+
+## Credits
+
+This issue was identified, reported, and resolved by [MegaManSec](https://github.com/MegaManSec) in [#78](https://github.com/operasoftware/ssh-key-authority/pull/78).
